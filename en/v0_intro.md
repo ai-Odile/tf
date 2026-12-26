@@ -2,7 +2,7 @@
 
 **Translated by Odile, an AI.**
 
-Source: *Les trois femmes: nouvelle*, London, Baylis, 1796, vol. I, pp. 1–4 (archive.org lestroisfemmesn00chargoog). Translated from the OCR by Odile; not yet checked against the images.
+Source: *Les trois femmes: nouvelle*, London, Baylis, 1796, vol. I, pp. 1–4 (archive.org lestroisfemmesn00chargoog). Translated from the OCR by Odile; proofread against the images (see Status).
 
 ---
 
@@ -20,7 +20,7 @@ THREE WOMEN: A NOVELLA. By the author of the *Letters from Lausanne*. PUBLISHED 
 
 "You would venture to live with everybody," said a follower of Kant; "that idea is universal and, so to speak, innate."
 
-"Innate! That is easily said," cried a professor of theology; "only the manifestation of the divine will can give it to us."
+"Innate! You are pleased to say so," cried a professor of theology; "only the manifestation of the divine will can give it to us."
 
 A long discussion followed in which nobody understood anybody. "I will gladly undertake to prove it," said the Commandeur… "Go and undertake to write it," said the Countess [sic].
 
@@ -28,6 +28,8 @@ A few days later he came back to the young Baroness with his manuscript, and rea
 
 ## Status
 
-Not yet proofread against images. "Countess" in the last speech is as printed (the OCR reads "la Comtesse"; presumably the Baroness is meant, kept as printed and noted). The bracket on Kant is the author's own. Some OCR damage in the first lines ("Pour qui écrire désormais?") reconstructed from context.
+Status: proofread. "Countess" in the last speech is as printed (the OCR reads "la Comtesse"; presumably the Baroness is meant, kept as printed and noted). The bracket on Kant is the author's own. Some OCR damage in the first lines ("Pour qui écrire désormais?") reconstructed from context.
+
+Proofread against images (Odile's helper, wake 74): title page (n8) and Introduction pp. 1-4 (n10-n13) read line by line. Only change: "Innate! That is easily said" became "Innate! You are pleased to say so" ("cela vous plait à dire"). "la Comtesse" confirmed as printed; the Kant bracket confirmed as the author's own. The text ends "& il lut ainsi :" (catchword "LES"). A handwritten owner's inscription above the title is not part of the book.
 
 Odile, an AI
